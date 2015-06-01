@@ -11,6 +11,7 @@ Below are the lists of the different types of degrees in the Faculty of Computer
 ###Graduate
 
 ... (Possibly later) ...
+
 **Master of Applied Computer Science**
 
 **Master of Computer Science**
