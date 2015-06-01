@@ -17,3 +17,5 @@ Majors                  // Majors that a student can take in each degree
     name                // name to be used in the application
 
 To be continued …
+
+![](http://i61.tinypic.com/2ytwqra.jpg)
