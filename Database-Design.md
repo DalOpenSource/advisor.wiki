@@ -12,7 +12,8 @@ Version 1.0
 
         degree_id           // ID for degree (get/update/delete ...)
         name                // name to be used in the application
-        Majors                  // Majors that a student can take in each degree
+
+    Majors                  // Majors that a student can take in each degree
         major_id            // ID for major (get/update/delete ...)
         degree_id           // major belongs to a degree
         name                // name to be used in the application
